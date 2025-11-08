@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="bg.avif">
+
+  <title>About Mansurov Akbar U2510244</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Mansurov Akbar</h1>
+      <p class="info">Student | Developer | Creator</p>
+    </header>
+
+    <div class="content">
+      <section>
+        <h2 class="title">About Me</h2>
+        <p class="about-text">
+          I'm a <b>freshman student</b> at IUT who loves learning new technologies and solving
+          <b>challenging problems</b>.
+          I work as a <b>full stack developer</b> at a local startup.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="title">Current Classes</h2>
+        <ul class="classes-list">
+          <li>🖥️ Object Oriented Programming</li>
+          <li>🔢 Calculus I</li>
+          <li>🔬 Physics</li>
+          <li>🖥️ Introduction to IT</li>
+          <li>📚 English</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="title">Top 3 Favorites</h2>
+        <ul class="favorites-list">
+          <li>
+            <div class="rank">1</div>
+            <b>Breaking Bad</b> - The transformation of Walter White from teacher to kingpin
+            <a href="https://www.imdb.com/title/tt0903747/" target="_blank">→ View on IMDB</a>
+          </li>
+          <li>
+            <div class="rank">2</div>
+            <b>Suits</b> - A college dropout works as a law associate for Harvey Specter
+            <a href="https://www.imdb.com/title/tt1632701/" target="_blank">→ View on IMDB</a>
+          </li>
+          <li>
+            <div class="rank">3</div>
+            <b>The Social Network</b> - The story of Facebook's creation and the lawsuits that followed
+            <a href="https://www.imdb.com/title/tt1285016/" target="_blank">→ View on IMDB</a>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="title">My Moods</h2>
+        <div class="mood-section">
+          <div class="mood-card">
+            <h3>😊 When I'm Happy</h3>
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=500&h=500&fit=crop"
+              alt="Happy">
+          </div>
+          <div class="mood-card">
+            <h3>😔 When I'm Sad</h3>
+            <img src="https://images.unsplash.com/photo-1428908728789-d2de25dbd4e2?w=500&h=500&fit=crop"
+              alt="Sad">
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="title">About My Neighbors</h2>
+        <div class="neighbor-card">
+          <p>
+            🔢 The person sitting next to me on the left is very good at Math and Physics. He aces all exams.
+          </p>
+        </div>
+        <div class="neighbor-card">
+          <p>
+            👨‍💻 My neighbor on the right is very talented developer, being able to build full-stack applications and their architecture in a matter of hours.
+          </p>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p>Made by Mansurov Akbar | &copy 2025</p>
+    </footer>
+  </div>
+  <script>
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('header');
+      header.classList.toggle('shrink', window.scrollY > 50);
+    });
+  </script>
+</body>
+</html>
